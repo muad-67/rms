@@ -1,5 +1,5 @@
 # Use official Nginx image
-FROM nginx:alpine
+FROM nginx:latest
 
 # Set working directory
 WORKDIR /usr/share/nginx/html

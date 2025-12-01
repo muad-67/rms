@@ -57,8 +57,12 @@ rms/
 # Install dependencies
 npm install
 
-# Start server
+# Start server (Docker)
 npm run dev
+
+# Start server (Local)
+npm start
+
 ```
 
 #### 2. Run with Docker
